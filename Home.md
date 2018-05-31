@@ -1,1 +1,2 @@
-Welcome to the wiki wiki!
+固まった文章系（旧名称でいう公文書）を/documents配下に、
+ビルド手順方法などのちょこちょこと編集するべきものは/documents/wiki配下に設置してはどうだろうか？
