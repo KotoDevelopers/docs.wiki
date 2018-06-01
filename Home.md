@@ -1,2 +1,5 @@
-固まった文章系（旧名称でいう公文書）を/documents配下に、
-ビルド手順方法などのちょこちょこと編集するべきものは/documents/wiki配下に設置してはどうだろうか？
+議論の報告書などのドキュメントや
+ビルド手順などの手順書を記載していきます
+
+Documents such as a discussion report
+We will write instructions such as build procedures
