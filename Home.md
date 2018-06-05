@@ -25,7 +25,7 @@ Links
 Official Koto Webpage https://moortz.github.io/web/  
 Official Koto Discord https://discord.gg/HmsTDww  
 Official Koto BitcoinTalk https://bitcointalk.org/index.php?topic=2728195.0  
-Official Koto GitHub https://github.com/koto-dev  
+Official Koto GitHub https://github.com/KotoDevelopers/ 
 Official Koto Discourse https://discourse.koto.cash/ (Japanese)  
 AskMona Koto Mining Discussion http://askmona.org/8020 (Japanese)  
 AskMona Koto Develop Discussion http://askmona.org/8590 (Japanese)  
@@ -69,7 +69,7 @@ RoadMap for miners
     2. Java GUI Wallet
     3. koto-cli (CUI)
 3. Mining
-    1. Get Miner [Windows-x64](https://github.com/koto-dev/cpuminer-yescrypt/releases/download/v2.4/Kotominer_win_x64_v2.4.zip) [Windows-x86](https://github.com/koto-dev/cpuminer-yescrypt/releases/download/v2.4/Kotominer_win_x86_v2.4.zip) [MAC](https://github.com/koto-dev/cpuminer-yescrypt/releases/download/180118/180118_minerd_for_mac.zip)
+    1. Get Miner [Windows-x64](https://github.com/KotoDevelopers/cpuminer-yescrypt/releases/download/v2.4/Kotominer_win_x64_v2.4.zip) [Windows-x86](https://github.com/KotoDevelopers/cpuminer-yescrypt/releases/download/v2.4/Kotominer_win_x86_v2.4.zip) [MAC](https://github.com/KotoDevelopers/cpuminer-yescrypt/releases/download/180118/180118_minerd_for_mac.zip)
     2. Mining
     3. Sheilding (for Solo miner)
 
