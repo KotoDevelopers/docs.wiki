@@ -8,8 +8,8 @@ Overview
 |Unit|KOTO|
 |Algorithm|yescrypt (GlobalBoost-Y)|
 |Default rpc port|8432|
-|Total coins|212,000,000 KOTO|
-|Premine|1.849% (3,920,000 KOTO) \*1|
+|Total coins|214,160,000 KOTO|
+|Premine|1.83% (3,920,000 KOTO) \*1|
 |Block time|1 minutes|
 |Block reward|100 KOTO \*2|
 |Halving interval|1,051,200 blocks (2 years)|
@@ -22,11 +22,11 @@ Minning confirmation : 100 blocks
 Links
 ========
 
-Official Koto Webpage https://moortz.github.io/web/  
+Official Koto Webpage https://ko-to.org/  
 Official Koto Discord https://discord.gg/HmsTDww  
 Official Koto BitcoinTalk https://bitcointalk.org/index.php?topic=2728195.0  
 Official Koto GitHub https://github.com/KotoDevelopers/ 
-Official Koto Discourse https://discourse.koto.cash/ (Japanese)  
+Official Koto Discourse https://discourse.ko-to.org/
 AskMona Koto Mining Discussion http://askmona.org/8020 (Japanese)  
 AskMona Koto Develop Discussion http://askmona.org/8590 (Japanese)  
 
