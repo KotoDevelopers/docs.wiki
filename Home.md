@@ -25,7 +25,7 @@ Links
 Official Koto Webpage https://ko-to.org/  
 Official Koto Discord https://discord.gg/HmsTDww  
 Official Koto BitcoinTalk https://bitcointalk.org/index.php?topic=2728195.0  
-Official Koto GitHub https://github.com/KotoDevelopers/ 
+Official Koto GitHub https://github.com/KotoDevelopers/
 Official Koto Discourse https://discourse.ko-to.org/
 AskMona Koto Mining Discussion http://askmona.org/8020 (Japanese)  
 AskMona Koto Develop Discussion http://askmona.org/8590 (Japanese)  
@@ -59,11 +59,10 @@ Java based Koto Wallet controller for kotod
 
 RoadMap for miners
 ========
-1. [Get Wallet](https://github.com/koto-dev/wiki/wiki/1.-Get-Wallet)
-    1. [Web Wallet](https://github.com/koto-dev/wiki/wiki/1.-Get-Wallet#miner1_1)
-    2. [Windows Wallet](https://github.com/koto-dev/wiki/wiki/1.-Get-Wallet#2-windows-wallet)
-    3. [OSX Wallet](https://github.com/koto-dev/wiki/wiki/1.-Get-Wallet#3-osx-wallet)
-    4. [Linux Wallet](https://github.com/koto-dev/wiki/wiki/1.-Get-Wallet#4linux-wallet)
+1. [Get Wallet](0.-Get-Wallet)
+    1. [Windows Wallet](0.-Get-Wallet#2-windows-wallet)
+    2. [OSX Wallet](0.-Get-Wallet#3-osx-wallet)
+    3. [Linux Wallet](0.-Get-Wallet#4linux-wallet)
 2. Make Transparent Address
     1. Web Wallet
     2. Java GUI Wallet
