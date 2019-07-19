@@ -54,8 +54,7 @@ Koto wallet initializer.
 OS native Koto wallet executable.  
 * koto-cli(.exe)  
 CUI based Koto wallet controller for kotod.  
-* KotoWingWalletUI.jar  
-Java based Koto Wallet controller for kotod  
+
 
 RoadMap for miners
 ========
